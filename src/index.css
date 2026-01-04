@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-primary {
+    box-shadow: 0 0 20px rgba(0, 147, 233, 0.4);
+  }
+
+  .glow-primary-hover:hover {
+    box-shadow: 0 0 30px rgba(0, 147, 233, 0.6);
+  }
+}
